@@ -1,0 +1,43 @@
+body {
+    background: linear-gradient(to right, #7c4464, #de7d64);
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+.buttons { margin-bottom: 25px; }
+.buttons button {
+    background-color: #2d3441; color: white; border: none;
+    padding: 12px 30px; border-radius: 25px; cursor: pointer; margin: 3px;
+}
+.card {
+    background-color: #2d3441; color: white; width: 350px;
+    text-align: center; border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2); overflow: hidden;
+}
+.profile { padding-top: 30px; }
+.profile img {
+    width: 100px; height: 100px; border-radius: 50%;
+    border: 4px solid #de7d64; object-fit: cover;
+}
+.card h2 { margin-top: 25px; }
+.card p { color: #aab4c5; padding: 10px 25px; line-height: 1.5; }
+.contact {
+    display: inline-block; background-color: #3b4558; color: white;
+    padding: 15px 25px; border-radius: 30px; text-decoration: none;
+    margin: 10px 0 30px;
+}
+.social { background-color: #202736; padding: 20px; }
+.social img { width: 25px; height: 25px; margin: 10px; }
+.social a { text-decoration: none; }
+.light-image { display: none; }
+.light-mode { background: linear-gradient(to right, #fce4ec, #ffd180); }
+.light-mode .card { background-color: white; color: #333; }
+.light-mode .card p { color: gray; }
+.light-mode .contact { background-color: #eeeeee; color: #333; }
+.light-mode .social { background-color: #f1f1f1; }
+.light-mode .dark-image { display: none; }
+.light-mode .light-image { display: inline-block; }
